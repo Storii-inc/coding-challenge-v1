@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+.github/
+.vscode/
+package-lock.json
+
+# yarn v3
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
